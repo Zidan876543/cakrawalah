@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="PT Cakrawala Data Nusantara - Mengolah Data, Membuka Wawasan, Membangun Masa Depan.">
+    <meta name="theme-color" content="#080e19">
+
+    <title>PT Cakrawala Data Nusantara | Data & Intelligence</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<div id="loader">
+    <div class="loader-content">
+        <div class="loader-symbol">CDN</div>
+        <div class="loader-line"></div>
+        <p>INITIALIZING DATA SYSTEM</p>
+    </div>
+</div>
+
+<div class="background-grid"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAVIGATION -->
+<header class="topbar">
+    <a href="#beranda" class="brand">
+        <div class="brand-symbol">CDN</div>
+        <div class="brand-text">
+            <strong>CAKRAWALA</strong>
+            <span>DATA NUSANTARA</span>
+        </div>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+    </button>
+
+    <nav id="navMenu">
+        <a href="#beranda" class="active">Beranda</a>
+        <a href="#perusahaan">Perusahaan</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#produk">Produk</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#eksplorasi">Eksplorasi Data</a>
+    </nav>
+
+    <a href="#produk" class="nav-cta">Jelajahi Platform ↗</a>
+</header>
+
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="beranda">
+
+    <div class="hero-grid">
+
+        <div class="hero-copy reveal">
+
+            <div class="eyebrow">
+                <span class="status-dot"></span>
+                DATA INTELLIGENCE COMPANY
+            </div>
+
+            <h1>
+                Mengubah Data<br>
+                Menjadi <span class="gradient-text">Wawasan.</span>
+            </h1>
+
+            <p class="hero-description">
+                PT Cakrawala Data Nusantara merupakan perusahaan yang
+                berfokus pada pengolahan data, analisis statistik,
+                visualisasi informasi, dan pengembangan platform digital
+                untuk menghadirkan informasi yang lebih mudah dipahami.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#perusahaan" class="button-primary">
+                    Mengenal Perusahaan <span>↗</span>
+                </a>
+
+                <a href="#dashboard" class="button-secondary">
+                    Lihat Data
+                </a>
+            </div>
+
+            <div class="hero-trust">
+                <div class="trust-item">
+                    <strong>DATA</strong>
+                    <span>Driven Insight</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <strong>VISUAL</strong>
+                    <span>Information Design</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <strong>DIGITAL</strong>
+                    <span>Platform Innovation</span>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="hero-visual reveal">
+
+            <div class="visual-orbit orbit-one"></div>
+            <div class="visual-orbit orbit-two"></div>
+
+            <div class="hero-main-card spotlight">
+                <div class="card-top">
+                    <span>INDONESIA DATA OVERVIEW</span>
+                    <span class="live-label">
+                        <i></i> LIVE PREVIEW
+                    </span>
+                </div>
+
+                <div class="hero-card-title">
+                    <span>Ruang Data Perhotelan</span>
+                    <small>JAN — OKT 2026</small>
+                </div>
+
+                <div class="hero-number" id="heroAverage">--%</div>
+                <div class="hero-number-label">
+                    RATA-RATA TPK NASIONAL
+                </div>
+
+                <canvas id="heroSparkline"></canvas>
+
+                <div class="hero-card-bottom">
+                    <div>
+                        <strong id="heroProvinceCount">38</strong>
+                        <span>Provinsi</span>
+                    </div>
+                    <div>
+                        <strong>10</strong>
+                        <span>Periode Bulanan</span>
+                    </div>
+                    <div>
+                        <strong>380</strong>
+                        <span>Data Observasi</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="floating-card floating-one">
+                <span class="floating-icon">↗</span>
+                <div>
+                    <strong>Data Analysis</strong>
+                    <small>Statistical Insight</small>
+                </div>
+            </div>
+
+            <div class="floating-card floating-two">
+                <span class="floating-icon gold-icon">◈</span>
+                <div>
+                    <strong>38 Provinces</strong>
+                    <small>National Coverage</small>
+                </div>
+            </div>
+
+            <div class="hero-index">01 / 06</div>
+        </div>
+
+    </div>
+
+    <div class="hero-bottom-line">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-line"></div>
+        <span>EST. DATA & INSIGHT</span>
+    </div>
+
+</section>
+
+
+<!-- TICKER -->
+<div class="ticker">
+    <div class="ticker-track">
+        <span>DATA PROCESSING</span><i>✳</i>
+        <span>STATISTICAL ANALYSIS</span><i>✳</i>
+        <span>DATA VISUALIZATION</span><i>✳</i>
+        <span>DIGITAL INFORMATION</span><i>✳</i>
+        <span>DATA PROCESSING</span><i>✳</i>
+        <span>STATISTICAL ANALYSIS</span><i>✳</i>
+        <span>DATA VISUALIZATION</span><i>✳</i>
+        <span>DIGITAL INFORMATION</span><i>✳</i>
+    </div>
+</div>
+
+
+<!-- COMPANY PROFILE -->
+<section class="section company-section" id="perusahaan">
+
+    <div class="section-heading reveal">
+        <div>
+            <div class="eyebrow">01 — COMPANY PROFILE</div>
+            <h2>Mengenal <span class="gradient-text">Cakrawala.</span></h2>
+        </div>
+        <p>
+            Membangun jembatan antara data, informasi,
+            dan pemahaman melalui teknologi digital.
+        </p>
+    </div>
+
+    <div class="company-grid">
+
+        <div class="company-intro spotlight reveal">
+            <div class="section-number">01</div>
+            <span class="small-label">TENTANG KAMI</span>
+
+            <h3>Informasi yang baik dimulai dari data yang dipahami.</h3>
+
+            <p>
+                PT Cakrawala Data Nusantara bergerak dalam bidang
+                pengolahan data, analisis informasi, visualisasi statistik,
+                dan pengembangan platform digital.
+            </p>
+
+            <p>
+                Kami menghadirkan pendekatan yang menghubungkan data
+                dengan informasi yang lebih terstruktur, komunikatif,
+                dan mudah diakses. Melalui pemanfaatan teknologi,
+                data diharapkan dapat menjadi dasar untuk memahami
+                perkembangan berbagai sektor.
+            </p>
+
+            <div class="company-signature">
+                <span class="signature-line"></span>
+                <span>CAKRAWALA DATA NUSANTARA</span>
+            </div>
+        </div>
+
+
+        <div class="company-side">
+
+            <article class="identity-card spotlight reveal">
+                <div class="identity-icon">◎</div>
+                <span class="small-label">OUR VISION</span>
+                <h3>Visi Perusahaan</h3>
+                <p>
+                    Menjadi perusahaan pengolahan dan analisis data
+                    yang inovatif, informatif, serta berkontribusi
+                    dalam meningkatkan pemanfaatan data untuk
+                    mendukung pengambilan keputusan.
+                </p>
+            </article>
+
+            <article class="identity-card spotlight reveal">
+                <div class="identity-icon">⌘</div>
+                <span class="small-label">OUR MISSION</span>
+                <h3>Misi Perusahaan</h3>
+                <ul class="mission-list">
+                    <li>Mengolah data menjadi informasi yang terstruktur.</li>
+                    <li>Mengembangkan platform informasi berbasis digital.</li>
+                    <li>Menyajikan visualisasi dan analisis secara transparan.</li>
+                    <li>Mendorong pemanfaatan data dalam berbagai sektor.</li>
+                </ul>
+            </article>
+
+        </div>
+    </div>
+
+
+    <!-- VALUES -->
+    <div class="subsection-heading reveal">
+        <div class="eyebrow">OUR PRINCIPLES</div>
+        <h3>Nilai yang Menjadi Fondasi</h3>
+    </div>
+
+    <div class="values-grid">
+
+        <article class="value-card spotlight reveal">
+            <span class="value-number">01</span>
+            <div class="value-icon">◈</div>
+            <h4>Akurasi</h4>
+            <p>Mengutamakan ketelitian dalam proses pengolahan dan penyajian data.</p>
+        </article>
+
+        <article class="value-card spotlight reveal">
+            <span class="value-number">02</span>
+            <div class="value-icon">⌁</div>
+            <h4>Transparansi</h4>
+            <p>Menyajikan informasi dengan metodologi dan keterangan yang jelas.</p>
+        </article>
+
+        <article class="value-card spotlight reveal">
+            <span class="value-number">03</span>
+            <div class="value-icon">✳</div>
+            <h4>Inovasi</h4>
+            <p>Mengembangkan pendekatan dan teknologi untuk penyajian informasi.</p>
+        </article>
+
+        <article class="value-card spotlight reveal">
+            <span class="value-number">04</span>
+            <div class="value-icon">⌘</div>
+            <h4>Kebermanfaatan</h4>
+            <p>Mendorong informasi agar dapat dipahami dan dimanfaatkan secara luas.</p>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section class="section services-section" id="layanan">
+
+    <div class="section-heading reveal">
+        <div>
+            <div class="eyebrow">02 — WHAT WE DO</div>
+            <h2>Solusi Berbasis <span class="gradient-text">Data.</span></h2>
+        </div>
+        <p>
+            Mengembangkan informasi melalui proses
+            pengolahan, analisis, dan teknologi.
+        </p>
+    </div>
+
+    <div class="services-grid">
+
+        <article class="service-card spotlight reveal">
+            <div class="service-top">
+                <span>01</span><span>↗</span>
+            </div>
+            <div class="service-icon">▦</div>
+            <h3>Data Processing</h3>
+            <p>
+                Pengolahan dan penyusunan data agar menjadi
+                informasi yang lebih sistematis dan mudah digunakan.
+            </p>
+            <div class="service-line"></div>
+        </article>
+
+        <article class="service-card spotlight reveal">
+            <div class="service-top">
+                <span>02</span><span>↗</span>
+            </div>
+            <div class="service-icon">⌁</div>
+            <h3>Statistical Analysis</h3>
+            <p>
+                Penggunaan metode statistik untuk memahami
+                pola, perubahan, dan karakteristik suatu data.
+            </p>
+            <div class="service-line"></div>
+        </article>
+
+        <article class="service-card spotlight reveal">
+            <div class="service-top">
+                <span>03</span><span>↗</span>
+            </div>
+            <div class="service-icon">▥</div>
+            <h3>Data Visualization</h3>
+            <p>
+                Penyajian data melalui grafik, tabel,
+                indikator, dan visualisasi interaktif.
+            </p>
+            <div class="service-line"></div>
+        </article>
+
+        <article class="service-card spotlight reveal">
+            <div class="service-top">
+                <span>04</span><span>↗</span>
+            </div>
+            <div class="service-icon">⌘</div>
+            <h3>Digital Platform</h3>
+            <p>
+                Pengembangan platform informasi digital
+                untuk mengakses dan mengeksplorasi data.
+            </p>
+            <div class="service-line"></div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- PRODUCT -->
+<section class="section product-section" id="produk">
+
+    <div class="section-heading reveal">
+        <div>
+            <div class="eyebrow">03 — FLAGSHIP PLATFORM</div>
+            <h2>Produk <span class="gradient-text">Unggulan.</span></h2>
+        </div>
+        <p>
+            Salah satu wujud pengembangan informasi
+            berbasis data oleh Cakrawala Data Nusantara.
+        </p>
+    </div>
+
+    <div class="product-showcase spotlight reveal">
+
+        <div class="product-content">
+            <div class="product-label">
+                <span class="status-dot"></span>
+                FLAGSHIP DIGITAL PLATFORM
+            </div>
+
+            <h3>Ruang Data<br><span>Perhotelan Indonesia.</span></h3>
+
+            <p>
+                Platform eksplorasi data yang menyajikan informasi
+                Tingkat Penghunian Kamar (TPK) hotel berbintang
+                di Indonesia melalui dashboard statistik,
+                visualisasi, dan tabel data interaktif.
+            </p>
+
+            <div class="product-features">
+                <span>38 Provinsi</span>
+                <span>10 Periode Bulanan</span>
+                <span>Data Interaktif</span>
+            </div>
+
+            <a href="#dashboard" class="button-primary">
+                Buka Dashboard <span>↗</span>
+            </a>
+        </div>
+
+        <div class="product-visual">
+            <div class="product-window">
+                <div class="window-header">
+                    <div class="window-dots"><i></i><i></i><i></i></div>
+                    <span>RUANG DATA / DASHBOARD</span>
+                    <span>2026</span>
+                </div>
+
+                <div class="window-content">
+                    <div class="window-stat">
+                        <small>AVERAGE OCCUPANCY</small>
+                        <strong id="productAverage">--%</strong>
+                    </div>
+
+                    <div class="window-bars" id="productBars"></div>
+
+                    <div class="window-bottom">
+                        <span>INDONESIA</span>
+                        <span>JAN — OCT 2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- DASHBOARD -->
+<section class="section dashboard-section" id="dashboard">
+
+    <div class="section-heading reveal">
+        <div>
+            <div class="eyebrow">04 — NATIONAL OVERVIEW</div>
+            <h2>Data dalam <span class="gradient-text">Angka.</span></h2>
+        </div>
+        <p>
+            Gambaran statistik Tingkat Penghunian Kamar
+            hotel berbintang berdasarkan dataset yang tersedia.
+        </p>
+    </div>
+
+
+    <div class="dashboard-meta reveal">
+        <div>
+            <span class="status-dot"></span>
+            DATA OVERVIEW
+        </div>
+        <span>PERIODE JANUARI — OKTOBER 2026</span>
+    </div>
+
+
+    <div class="kpi-grid">
+
+        <article class="kpi spotlight reveal">
+            <span>RATA-RATA NASIONAL</span>
+            <strong id="nationalAverage">--%</strong>
+            <small>Rata-rata seluruh provinsi dan periode</small>
+            <div class="kpi-decoration">01</div>
+        </article>
+
+        <article class="kpi spotlight reveal">
+            <span>TPK TERTINGGI</span>
+            <strong id="highestValue">--%</strong>
+            <small id="highestMonth">--</small>
+            <div class="kpi-decoration">02</div>
+        </article>
+
+        <article class="kpi spotlight reveal">
+            <span>TPK TERENDAH</span>
+            <strong id="lowestValue">--%</strong>
+            <small id="lowestMonth">--</small>
+            <div class="kpi-decoration">03</div>
+        </article>
+
+        <article class="kpi spotlight reveal">
+            <span>CAKUPAN DATA</span>
+            <strong id="coverageValue">38</strong>
+            <small>Provinsi di Indonesia</small>
+            <div class="kpi-decoration">04</div>
+        </article>
+
+    </div>
+
+
+    <div class="dashboard-main-grid">
+
+        <article class="chart-panel spotlight reveal">
+
+            <div class="panel-heading">
+                <div>
+                    <span class="small-label">NATIONAL TREND</span>
+                    <h3>Pergerakan TPK Nasional</h3>
+                </div>
+                <span class="chart-period">2026</span>
+            </div>
+
+            <div class="chart-legend">
+                <span><i></i> Rata-rata TPK</span>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="nationalChart"></canvas>
+            </div>
+
+            <div class="chart-statistics" id="chartStatistics"></div>
+            <p class="chart-insight" id="chartInsight"></p>
+
+        </article>
+
+
+        <article class="ranking-panel spotlight reveal">
+
+            <div class="panel-heading">
+                <div>
+                    <span class="small-label">TOP PERFORMERS</span>
+                    <h3>10 Provinsi Teratas</h3>
+                </div>
+                <span class="ranking-icon">↗</span>
+            </div>
+
+            <div id="topRanking" class="ranking-list"></div>
+
+        </article>
+
+    </div>
+
+    <div class="dashboard-note">
+        <span>ⓘ</span>
+        <p>
+            Angka yang ditampilkan merupakan hasil pengolahan
+            dataset yang digunakan pada platform ini.
+            Interpretasi statistik perlu memperhatikan sumber
+            dan metodologi data.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- DATA EXPLORATION -->
+<section class="section exploration-section" id="eksplorasi">
+
+    <div class="section-heading reveal">
+        <div>
+            <div class="eyebrow">05 — DATA EXPLORER</div>
+            <h2>Jelajahi <span class="gradient-text">Data.</span></h2>
+        </div>
+        <p>
+            Telusuri data per provinsi dan periode,
+            lalu lihat hasil pengolahannya secara langsung.
+        </p>
+    </div>
+
+
+    <div class="explorer-panel spotlight reveal">
+
+        <div class="explorer-header">
+            <div>
+                <span class="small-label">INTERACTIVE DATABASE</span>
+                <h3>Eksplorasi Statistik Perhotelan</h3>
+            </div>
+
+            <div class="database-status">
+                <span class="status-dot"></span>
+                DATABASE READY
+            </div>
+        </div>
+
+
+        <div class="data-toolbar">
+
+            <div class="data-tabs">
+                <button class="data-tab active" data-mode="raw">
+                    Data Mentah
+                </button>
+                <button class="data-tab" data-mode="processed">
+                    Data Olahan
+                </button>
+            </div>
+
+            <div class="filter-controls">
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Cari provinsi..."
+                    >
+                </div>
+
+                <select id="monthFilter">
+                    <option value="all">Semua Bulan</option>
+                </select>
+
+                <button id="resetBtn" class="reset-button">
+                    Reset ↺
+                </button>
+
+            </div>
+        </div>
+
+
+        <div class="table-info">
+            <div>
+                <strong id="tableTitle">DATA MENTAH TPK</strong>
+                <span id="rowCount">38 provinsi</span>
+            </div>
+
+            <button id="exportBtn" class="export-button">
+                ↓ Export CSV
+            </button>
+        </div>
+
+
+        <div class="table-container">
+            <table>
+                <thead id="tableHead"></thead>
+                <tbody id="tableBody"></tbody>
+            </table>
+        </div>
+
+
+        <div class="table-footer">
+            <span>SHOWING <strong id="totalRows">38</strong> RECORDS</span>
+            <span>DATA PERIOD: JAN — OCT 2026</span>
+        </div>
+
+    </div>
+
+
+    <div class="methodology-grid">
+
+        <article class="method-card reveal">
+            <span class="method-number">01</span>
+            <h3>Data Mentah</h3>
+            <p>
+                Nilai TPK setiap provinsi berdasarkan
+                periode bulanan yang tersedia.
+            </p>
+        </article>
+
+        <article class="method-card reveal">
+            <span class="method-number">02</span>
+            <h3>Data Olahan</h3>
+            <p>
+                Ringkasan statistik berupa rata-rata,
+                nilai minimum, maksimum, dan standar deviasi.
+            </p>
+        </article>
+
+        <article class="method-card reveal">
+            <span class="method-number">03</span>
+            <h3>Analisis</h3>
+            <p>
+                Interpretasi untuk membantu memahami
+                pola dan karakteristik data.
+            </p>
+        </article>
+
+    </div>
+
+    <div class="methodology-note reveal">
+        <div class="methodology-icon">ⓘ</div>
+        <div>
+            <h4>Catatan Metodologi</h4>
+            <p>
+                Rata-rata nasional dihitung menggunakan rata-rata
+                aritmetika sederhana dari 38 nilai provinsi pada
+                setiap bulan. Rata-rata keseluruhan dihitung dari
+                seluruh observasi yang tersedia. Statistik provinsi
+                dihitung berdasarkan 10 periode bulanan.
+                Standar deviasi yang digunakan adalah standar deviasi
+                populasi. Dataset pada platform ini harus dibaca
+                sesuai sumber data yang mendasarinya.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- CLOSING -->
+<section class="closing-section">
+
+    <div class="closing-glow"></div>
+
+    <div class="closing-content reveal">
+        <div class="eyebrow">CAKRAWALA DATA NUSANTARA</div>
+
+        <h2>
+            Data membuka<br>
+            <span class="gradient-text">cakrawala baru.</span>
+        </h2>
+
+        <p>
+            Mengolah Data, Membuka Wawasan,
+            Membangun Masa Depan.
+        </p>
+
+        <a href="#beranda" class="button-primary">
+            Kembali ke Atas ↑
+        </a>
+    </div>
+
+    <div class="closing-decoration">CDN</div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+            <a href="#beranda" class="brand">
+                <div class="brand-symbol">CDN</div>
+                <div class="brand-text">
+                    <strong>CAKRAWALA</strong>
+                    <span>DATA NUSANTARA</span>
+                </div>
+            </a>
+
+            <p>
+                Mengolah Data, Membuka Wawasan,
+                Membangun Masa Depan.
+            </p>
+        </div>
+
+
+        <div class="footer-links">
+            <h4>PERUSAHAAN</h4>
+            <a href="#perusahaan">Profil</a>
+            <a href="#perusahaan">Visi & Misi</a>
+            <a href="#layanan">Layanan</a>
+        </div>
+
+
+        <div class="footer-links">
+            <h4>PLATFORM</h4>
+            <a href="#produk">Ruang Data Perhotelan</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#eksplorasi">Eksplorasi Data</a>
+        </div>
+
+
+        <div class="footer-links">
+            <h4>INFORMASI</h4>
+            <span>Data & Analytics</span>
+            <span>Digital Information</span>
+            <span>Indonesia</span>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+        <span>© 2026 PT Cakrawala Data Nusantara</span>
+        <span>DATA • INSIGHT • INNOVATION</span>
+    </div>
+
+</footer>
+
+</body>
+</html>
